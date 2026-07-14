@@ -1,0 +1,7 @@
+![NAS](NAS.svg)
+![database](database.svg)
+![internet](internet.svg)
+![printer](printer.svg)
+![server](server.svg)
+![smartphone](smartphone.svg)
+![tablette](tablette.svg)
