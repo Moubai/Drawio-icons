@@ -1,0 +1,12 @@
+<!-- ========================================== -->
+<!-- 12. IMPRIMANTE (Gris/Blanc)               -->
+<!-- ========================================== -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect x="14" y="4" width="36" height="14" rx="2" fill="#E3F2FD" stroke="#37474F" stroke-width="2"/>
+  <rect x="4" y="18" width="56" height="24" rx="4" fill="#78909C" stroke="#37474F" stroke-width="2"/>
+  <rect x="14" y="30" width="36" height="30" rx="2" fill="#E3F2FD" stroke="#37474F" stroke-width="2"/>
+  <circle cx="50" cy="26" r="2" fill="#4CAF50"/>
+  <rect x="20" y="40" width="24" height="2" fill="#90A4AE"/>
+  <rect x="20" y="46" width="24" height="2" fill="#90A4AE"/>
+  <rect x="20" y="52" width="16" height="2" fill="#90A4AE"/>
+</svg>

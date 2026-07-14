@@ -1,0 +1,8 @@
+<!-- ========================================== -->
+<!-- 4. NUAGE INTERNET (Bleu - Corrigé)        -->
+<!-- ========================================== -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <path d="M14 46 Q4 46 4 37 Q4 28 13 26 Q11 14 22 10 Q32 4 41 11 Q47 4 55 10 Q60 15 58 26 Q62 29 62 37 Q62 46 50 46 Z" 
+        fill="#42A5F5" stroke="#1565C0" stroke-width="2" stroke-linejoin="round"/>
+  <text x="32" y="40" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">@</text>
+</svg>

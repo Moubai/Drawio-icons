@@ -1,0 +1,9 @@
+<!-- ========================================== -->
+<!-- 10. BASE DE DONNÉES (Bleu)                -->
+<!-- ========================================== -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <path d="M12 16 Q12 8 32 8 Q52 8 52 16 L52 48 Q52 56 32 56 Q12 56 12 48 Z" fill="#42A5F5" stroke="#1565C0" stroke-width="2"/>
+  <ellipse cx="32" cy="16" rx="20" ry="8" fill="#90CAF9" stroke="#1565C0" stroke-width="2"/>
+  <path d="M12 28 Q12 36 32 36 Q52 36 52 28" fill="none" stroke="#1565C0" stroke-width="2"/>
+  <path d="M12 40 Q12 48 32 48 Q52 48 52 40" fill="none" stroke="#1565C0" stroke-width="2"/>
+</svg>
